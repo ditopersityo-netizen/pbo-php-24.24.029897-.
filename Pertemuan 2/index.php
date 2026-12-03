@@ -1,4 +1,3 @@
-
 <?php
 
 // LAB 2 — Class, Object, Constructor
